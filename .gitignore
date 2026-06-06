@@ -1,18 +1,9 @@
 ```
-*.pyc
-__pycache__/
-*.tmp
-*.log
-.env
-.env.local
-*.env.*
-coverage/
-.htmlcov/
-.coverage
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
-*.swo
+# Build outputs
+jadx_output/
+bin/
+lib/
+
+# Executables
+*.jar
 ```
